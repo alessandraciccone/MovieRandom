@@ -1,0 +1,97 @@
+.divMovie{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    margin-top:20px;
+
+}
+
+.dImgMovie{
+display: flex;
+justify-content: center;}
+
+.mpop {
+  width: 250px;
+  transition: transform 0.3s ease; 
+}
+
+.mpop:hover {
+  transform: scale(1.2); 
+}
+
+.cardMovie{
+    width:400px;
+    border: 1px solid #a020f0 !important;
+      background-color: rgb(39, 54, 60) !important;
+  margin-bottom:50px
+
+}
+
+.cardMovie:hover{
+    box-shadow: 0 0 20px 5px purple !important;
+    transform:scale(1.05);
+    border-color:#a020f0
+}
+
+.titleMovie{
+    text-align:center;
+    font-style: italic!important;
+  color: rgba(183, 183, 238, 0.95)!important;
+}
+
+.movieText{
+    text-align:center;
+    font-style:italic!important;
+      color: rgb(89, 158, 255) !important;
+font-size:small
+}
+
+.cName{
+    color:blueviolet!important;
+    font-size:large!important
+
+}
+
+.castMovie{
+    text-align:center;
+    font-style:normal !important;
+    color:aquamarine!important;
+font-size:small
+
+}
+.imgMovie{
+    width:100%;
+    height:auto;
+    border-bottom:1px solid #a020f0
+}
+
+.divBtn{
+    
+  display: flex;        
+  justify-content: center; 
+  align-items: center;
+  gap: 10px;              
+  width: 100%;             
+  margin-top: 10px;
+}
+
+
+
+.trailerBtn{
+    margin-right:15px;
+}
+
+.trailerBtn,
+.btnRandom {
+      display: inline-flex!important;
+
+  align-items: center !important;
+  gap: 3px !important;
+  font-size: 0.9rem;
+}
+.btnContent {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}

@@ -18,8 +18,8 @@ p {
 }
 
 .movieL {
-  width: 100px;
-  height: 100px;
+  width: 200px;
+  height: 200px;
   font-size: 50px; 
   display: inline-block; 
    font-style:normal !important
@@ -33,10 +33,11 @@ p {
   align-items: center;
   padding: 30px;
   margin: 100px auto 0 auto;
-  width: 250px;
-  min-height: 400px;
+  width: 400px;
+  min-height: 500px;
   border-radius: 10px;
   background-color: rgb(39, 54, 60) !important;
+  margin-bottom:50px
 }
 
 
@@ -57,7 +58,42 @@ p {
 .btn:hover{
      transform: scale(1.05);
          box-shadow:0 0 20px 5px  purple;
-
-
 }
 
+.emojiWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 10px;   
+  margin-bottom: 10px; 
+}
+
+.emojiBanner {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 2rem;
+  margin-bottom:20px;
+  animation: scroll 10s linear infinite;
+  margin-top:0px
+}
+
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.introText:hover {
+  color: #ff4081 !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.introText{
+    font-size: larger!important;
+      color: #ff4081 !important;
+      text-align: center;
+      font-family: 'Courier New', Courier, monospace;
+      font-style: italic;
+      margin-top:80px
+}

@@ -1,0 +1,27 @@
+.footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(58, 76, 83);
+  border: 2px solid purple;
+  border-radius: 10px 10px 0 0;
+  border-bottom:none !important;
+   box-shadow: 0 -4px 15px rgba(160, 32, 240, 0.5)
+}
+
+.footerText {
+  color: rgba(97, 97, 255, 0.95);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.footerIcons {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.footerCopy {
+  color: rgb(89, 158, 255);
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
